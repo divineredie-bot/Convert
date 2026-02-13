@@ -1,0 +1,85 @@
+body{
+    font-family: "Open Sans", sans-serif;
+    margin: 10px 20px;
+    background-image: url(love.jpg);
+    background-position: center;
+    background-repeat: repeat;
+    background-size: cover;
+}
+
+div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+h1{
+    text-align: center;
+    margin: 14px 0 0;
+    font-size: 30px;
+    color:rgb(150, 85, 96);
+}
+
+.hidden h1{
+    margin-top: 30px;
+}
+
+.convert{
+    width: 100vw;
+}
+
+.open{
+    width: 80vw;
+}
+
+.hidden{
+    display: none;
+}
+
+button{
+    margin-bottom: 20px;
+    width: 70vw;
+    font-size: 34px;
+    color: white;
+    outline: none;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 20px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+    font-weight: 550;
+}
+
+.see-btn{
+    background-color: rgb(255, 164, 179);
+    border: 5px solid #ffb5b5;
+    transition: transform 0.5s ease-in;
+}
+
+.ignor-btn{
+    background-color: #fff7e8;
+    color: rgb(162, 66, 77);
+    border: 5px solid white;
+    transition: transform 0.5s ease-in;
+    cursor: pointer;
+}
+
+.ignor-btn:hover{
+    transform: scale(0.5);
+}
+
+.see-btn:hover{
+    transform: scale(1.2);
+}
+
+p{
+    color: rgb(162, 66, 77);
+    font-size: 22px;
+    font-weight: 500;
+    background-color: rgb(246, 246, 246);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 50px;
+}
+
