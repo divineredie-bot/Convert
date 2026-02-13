@@ -10,7 +10,10 @@ ignorBtn.addEventListener("click", ignor);
 
 function see(){
     start.style.display = "none";
-    hidden.style.display = "flex";
+    hidden.classList.add("visible");
+    requestAnimationFrame(() => {
+        hidden.classList.add("show");
+    });
 }
 
 function ignor(){
